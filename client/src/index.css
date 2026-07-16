@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-primary-50: #fff7ed;
+  --color-primary-100: #ffedd5;
+  --color-primary-500: #f97316;
+  --color-primary-600: #ea580c;
+  --color-primary-700: #c2410c;
+  
+  --color-accent-500: #ef4444;
+  --color-accent-600: #dc2626;
+  
+  --color-veg-500: #22c55e;
+  --color-veg-600: #16a34a;
+}
+
+/* Custom global scrollbars and styling */
+@layer base {
+  body {
+    @apply antialiased selection:bg-orange-500 selection:text-white transition-colors duration-300;
+  }
+}
+
+/* Custom leaflet map style overrides */
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+  z-index: 1;
+}

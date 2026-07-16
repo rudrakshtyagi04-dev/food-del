@@ -1,0 +1,6 @@
+{
+  "name": "AHAAR",
+  "description": "Premium hyperlocal food and grocery delivery platform inspired by the futuristic Indian foodtech landscape.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
